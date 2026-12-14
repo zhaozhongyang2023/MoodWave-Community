@@ -1,0 +1,30 @@
+{
+  "name": "moodwave-community",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "type": "module",
+  "description": "Local music player for Decky Loader",
+  "scripts": {
+    "build": "rollup -c",
+    "typecheck": "tsc --noEmit",
+    "test": "python3 -m unittest -v"
+  },
+  "dependencies": {
+    "@decky/api": "^1.1.2",
+    "@decky/ui": "^4.10.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.0",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "rollup": "^4.34.0",
+    "rollup-plugin-external-globals": "^0.11.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.8.0"
+  },
+  "license": "MIT"
+}

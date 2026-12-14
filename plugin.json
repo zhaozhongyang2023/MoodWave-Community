@@ -1,0 +1,10 @@
+{
+  "name": "MoodWave Community",
+  "author": "zhaozhongyang2023",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["music", "steam-deck"],
+    "description": "Play local music from the Steam Deck quick access menu."
+  }
+}
